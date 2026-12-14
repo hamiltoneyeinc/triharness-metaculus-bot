@@ -1,0 +1,96 @@
+{
+  "mode": "offline_synthetic_calibration_benchmark",
+  "disclaimer": "Synthetic benchmark generated deterministically from parametric stochastic models (GBM, Weibull hazard, Poisson) with simulated noisy/outlier samples; NOT live Metaculus tournament scoring. Run with --live once METACULUS_TOKEN is saved.",
+  "generated_at_utc": "2026-12-14T17:37:28.730467+00:00",
+  "seed": 42,
+  "binary_benchmark": {
+    "n_questions": 120,
+    "families": {
+      "gbm_threshold": 40,
+      "hazard_by_date": 40,
+      "poisson_count": 40
+    },
+    "metrics": {
+      "single_sample": {
+        "mean_log_score": -0.61662,
+        "worst_log_loss": -4.60517,
+        "mean_brier": 0.17766,
+        "ece_10bin": 0.1161
+      },
+      "raw_linear_mean": {
+        "mean_log_score": -0.45103,
+        "worst_log_loss": -3.1915,
+        "mean_brier": 0.144,
+        "ece_10bin": 0.06986
+      },
+      "template_median_01_99": {
+        "mean_log_score": -0.45619,
+        "worst_log_loss": -3.19332,
+        "mean_brier": 0.14895,
+        "ece_10bin": 0.0724
+      },
+      "triharness_trimmed_pool": {
+        "mean_log_score": -0.45277,
+        "worst_log_loss": -2.71826,
+        "mean_brier": 0.14644,
+        "ece_10bin": 0.05063
+      },
+      "triharness_pool_plus_quant_prior": {
+        "mean_log_score": -0.44917,
+        "worst_log_loss": -2.69984,
+        "mean_brier": 0.145,
+        "ece_10bin": 0.04972
+      }
+    },
+    "peer_edge_triharness_pool_vs_template_median": {
+      "n_questions": 120,
+      "mean_log_edge": 0.00342,
+      "ci90_low": -0.01898,
+      "ci90_high": 0.02392,
+      "brier_bot": 0.14644,
+      "brier_baseline": 0.14895,
+      "brier_improvement": 0.00251
+    },
+    "peer_edge_triharness_pool_vs_raw_mean": {
+      "n_questions": 120,
+      "mean_log_edge": -0.00174,
+      "ci90_low": -0.02046,
+      "ci90_high": 0.01658,
+      "brier_bot": 0.14644,
+      "brier_baseline": 0.144,
+      "brier_improvement": -0.00244
+    },
+    "peer_edge_triharness_anchored_vs_template_median": {
+      "n_questions": 120,
+      "mean_log_edge": 0.00702,
+      "ci90_low": -0.01217,
+      "ci90_high": 0.02607,
+      "brier_bot": 0.145,
+      "brier_baseline": 0.14895,
+      "brier_improvement": 0.00395
+    },
+    "peer_edge_triharness_anchored_vs_single": {
+      "n_questions": 120,
+      "mean_log_edge": 0.16745,
+      "ci90_low": 0.05112,
+      "ci90_high": 0.29504,
+      "brier_bot": 0.145,
+      "brier_baseline": 0.17766,
+      "brier_improvement": 0.03266
+    }
+  },
+  "numeric_cdf_benchmark": {
+    "n_questions": 40,
+    "open_bound_questions": 20,
+    "closed_bound_questions": 20,
+    "strict_monotonicity_passed": "40/40",
+    "boundary_semantics_passed": "40/40",
+    "mean_crps_single": 6.54802,
+    "mean_crps_median_cdf": 5.24442,
+    "mean_crps_triharness_mixture": 5.27557,
+    "mean_bin_log_score_single": -5.21468,
+    "mean_bin_log_score_median_cdf": -4.3627,
+    "mean_bin_log_score_triharness_mixture": -4.32205,
+    "bin_log_score_gain_vs_median": 0.04065
+  }
+}

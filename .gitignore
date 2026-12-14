@@ -1,6 +1,11 @@
 ###  Specific to Project ###
-benchmarks/
+benchmarks/*
+!benchmarks/offline_backtest_receipt.json
 sandbox.py
+CREDIT_REQUEST_DRAFT.md
+systemd/
+.env.*
+!.env.template
 
 
 ### General gitignore ###
